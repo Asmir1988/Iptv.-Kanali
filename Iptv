@@ -1,0 +1,61 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-id="HRT1.hr" tvg-logo="https://www.hrt.hr/favicon.ico" group-title="Croatia",HRT 1
+https://streaming.hrt.hr/live/hrt1/index.m3u8
+
+#EXTINF:-1 tvg-id="HRT2.hr" tvg-logo="https://www.hrt.hr/favicon.ico" group-title="Croatia",HRT 2
+https://streaming.hrt.hr/live/hrt2/index.m3u8
+
+#EXTINF:-1 tvg-id="HRT3.hr" tvg-logo="https://www.hrt.hr/favicon.ico" group-title="Croatia",HRT 3
+https://streaming.hrt.hr/live/hrt3/index.m3u8
+
+#EXTINF:-1 tvg-id="NovaTV.hr" tvg-logo="https://www.novatv.hr/favicon.ico" group-title="Croatia",Nova TV
+https://stream.novatv.hr/live/novatv/index.m3u8
+
+#EXTINF:-1 tvg-id="RTL.hr" tvg-logo="https://www.rtl.hr/favicon.ico" group-title="Croatia",RTL Televizija
+https://stream.rtl.hr/live/rtl/index.m3u8
+
+#EXTINF:-1 tvg-id="BN.ba" tvg-logo="https://www.rtvbn.com/favicon.ico" group-title="BiH",BN TV
+https://bnplayer.ba/live/bntv.m3u8
+
+#EXTINF:-1 tvg-id="RTRS.ba" tvg-logo="https://www.rtrs.tv/favicon.ico" group-title="BiH",RTRS
+https://rtrs.tv/live/index.m3u8
+
+#EXTINF:-1 tvg-id="FTV.ba" tvg-logo="https://www.federalna.ba/favicon.ico" group-title="BiH",FTV
+https://ftv.ba/live/ftv/index.m3u8
+
+#EXTINF:-1 tvg-id="BHRT.ba" tvg-logo="https://www.bhrt.ba/favicon.ico" group-title="BiH",BHRT 1
+https://www.bhrt.ba/live/bhrt1.m3u8
+
+#EXTINF:-1 tvg-id="RTS1.rs" tvg-logo="https://www.rts.rs/favicon.ico" group-title="Serbia",RTS 1
+https://stream.rts.rs/live/rts1/index.m3u8
+
+#EXTINF:-1 tvg-id="RTS2.rs" tvg-logo="https://www.rts.rs/favicon.ico" group-title="Serbia",RTS 2
+https://stream.rts.rs/live/rts2/index.m3u8
+
+#EXTINF:-1 tvg-id="Prva.rs" tvg-logo="https://www.prva.rs/favicon.ico" group-title="Serbia",Prva TV
+https://stream.prva.rs/live/prva/index.m3u8
+
+#EXTINF:-1 tvg-id="Pink.rs" tvg-logo="https://www.pink.rs/favicon.ico" group-title="Serbia",Pink TV
+https://stream.pink.rs/live/pink/index.m3u8
+
+#EXTINF:-1 tvg-id="NovaS.rs" tvg-logo="https://www.novas.rs/favicon.ico" group-title="Serbia",Nova S
+https://stream.novas.rs/live/novas/index.m3u8
+
+#EXTINF:-1 tvg-id="POP.tv.si" tvg-logo="https://www.pop.tv/favicon.ico" group-title="Slovenia",POP TV
+https://stream.pop.tv/live/pop/index.m3u8
+
+#EXTINF:-1 tvg-id="TVSLO1.si" tvg-logo="https://www.rtvslo.si/favicon.ico" group-title="Slovenia",TV SLO 1
+https://stream.rtvslo.si/live/tvslo1/index.m3u8
+
+#EXTINF:-1 tvg-id="TVSLO2.si" tvg-logo="https://www.rtvslo.si/favicon.ico" group-title="Slovenia",TV SLO 2
+https://stream.rtvslo.si/live/tvslo2/index.m3u8
+
+#EXTINF:-1 tvg-id="KanalA.si" tvg-logo="https://www.kanala.si/favicon.ico" group-title="Slovenia",Kanal A
+https://stream.kanala.si/live/kanala/index.m3u8
+
+#EXTINF:-1 tvg-id="OtoTV.si" tvg-logo="https://www.oto.si/favicon.ico" group-title="Slovenia",Oto TV
+https://stream.oto.si/live/oto/index.m3u8
+
+#EXTINF:-1 tvg-id="PlanetTV.si" tvg-logo="https://www.planet-tv.si/favicon.ico" group-title="Slovenia",Planet TV
+https://stream.planet-tv.si/live/planet/index.m3u8
